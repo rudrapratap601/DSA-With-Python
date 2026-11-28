@@ -55,7 +55,7 @@ Rather than learning another language for DSA, I want to focus my energy on:
 - [ ] Stacks
 - [ ] Queues
 - [ ] Deques
-- [ ] Recursion
+- [ ] Recursion *(In Progress)*
 - [ ] Binary Search *(In Progress)*
 
 ## Phase 3 — Trees
@@ -152,7 +152,7 @@ How much additional memory an algorithm requires as the input grows.
 | Linked Lists        | 🚀 Started     |               3 |
 | Stacks              | ⬜ Not Started |               0 |
 | Queues              | ⬜ Not Started |               0 |
-| Recursion           | ⬜ Not Started |               0 |
+| Recursion           | 🚀 Started     |               3 |
 | Binary Search       | 🚀 Started     |               1 |
 | Trees               | ⬜ Not Started |               0 |
 | Heaps               | ⬜ Not Started |               0 |
@@ -160,7 +160,7 @@ How much additional memory an algorithm requires as the input grows.
 | Greedy              | ⬜ Not Started |               0 |
 | Backtracking        | ⬜ Not Started |               0 |
 | Dynamic Programming | ⬜ Not Started |               0 |
-| **Total**           | **🔥 Active**  |          **26** |
+| **Total**           | **🔥 Active**  |          **29** |
 
 ---
 
@@ -188,8 +188,16 @@ DSA-With_Python/
 ├── Hashing/
 │   ├── character_frequency_queries.py             # Character frequency queries using array hashing
 │   └── query_frequency_of_elements.py             # Element frequency queries using dictionary hashing
-└── Linked_List/
-    └── linked_list.py                             # Singly Linked List: Traversal, Length, Sum of nodes
+├── Linked_List/
+│   └── linked_list.py                             # Singly Linked List: Traversal, Length, Sum of nodes
+└── Recursion/
+    ├── Python/
+    │   ├── 01_SONN.py                             # Sum of N natural numbers (parameterized & functional)
+    │   ├── 02_factorial.py                        # Factorial of a number (parameterized & functional)
+    │   └── 03_rev_array.py                        # Reverse array/subarray using two-pointer recursion
+    └── JavaScript/
+        ├── 01_SONN.js                             # Sum of N natural numbers in JavaScript
+        └── 02_factorial.js                        # Factorial of a number in JavaScript
 ```
 
 ### 📌 Current Highlights & Implemented Topics
@@ -207,6 +215,10 @@ DSA-With_Python/
   - Dictionary / hash map based frequency counting for integer query lookups ([query_frequency_of_elements.py](Hashing/query_frequency_of_elements.py)).
 - **[Linked Lists](Linked_List/)**:
   - Singly Linked List `Node` structure, manual chaining, pointer traversal (`print_ll`), node count calculation (`ll_length`), and node value summation (`sum_of_node`) ([linked_list.py](Linked_List/linked_list.py)).
+- **[Recursion](Recursion/)**:
+  - **Sum of N Natural Numbers**: Solved using both parameterized accumulation and functional return-value recursion in Python ([01_SONN.py](Recursion/Python/01_SONN.py)) and JavaScript ([01_SONN.js](Recursion/JavaScript/01_SONN.js)).
+  - **Factorial of a Number**: Implemented using parameterized and functional recursive approaches in Python ([02_factorial.py](Recursion/Python/02_factorial.py)) and JavaScript ([02_factorial.js](Recursion/JavaScript/02_factorial.js)).
+  - **Reverse an Array**: Two-pointer recursive swapping to reverse an array or subarray between indices `left` and `right` ([03_rev_array.py](Recursion/Python/03_rev_array.py)).
 
 ---
 
@@ -247,6 +259,6 @@ Become confident enough to solve unfamiliar algorithmic problems using structure
 
 **September 2026**
 
-**Language:** Python 🐍
+**Language:** Python 🐍 *(with solutions also in JavaScript 🟨)*
 
-**Status:** 🚀 In Progress (26 Problems / Solutions)
+**Status:** 🚀 In Progress (29 Problems / Solutions)
