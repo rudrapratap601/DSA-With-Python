@@ -144,7 +144,7 @@ How much additional memory an algorithm requires as the input grows.
 | ------------------- | -------------- | --------------: |
 | Big-O               | ✅ Completed   |              14 |
 | Arrays              | 🚀 Started     |               4 |
-| Sorting             | 🚀 Started     |               2 |
+| Sorting             | 🚀 Started     |               5 |
 | Strings             | ⬜ Not Started |               0 |
 | Hashing             | 🚀 Started     |               2 |
 | Two Pointers        | ⬜ Not Started |               0 |
@@ -152,7 +152,7 @@ How much additional memory an algorithm requires as the input grows.
 | Linked Lists        | 🚀 Started     |               3 |
 | Stacks              | ⬜ Not Started |               0 |
 | Queues              | ⬜ Not Started |               0 |
-| Recursion           | 🚀 Started     |               3 |
+| Recursion           | 🚀 Started     |               5 |
 | Binary Search       | 🚀 Started     |               1 |
 | Trees               | ⬜ Not Started |               0 |
 | Heaps               | ⬜ Not Started |               0 |
@@ -160,7 +160,7 @@ How much additional memory an algorithm requires as the input grows.
 | Greedy              | ⬜ Not Started |               0 |
 | Backtracking        | ⬜ Not Started |               0 |
 | Dynamic Programming | ⬜ Not Started |               0 |
-| **Total**           | **🔥 Active**  |          **29** |
+| **Total**           | **🔥 Active**  |          **34** |
 
 ---
 
@@ -172,19 +172,25 @@ DSA-With_Python/
 │   ├── note.md                                    # Comprehensive Big-O notes & complexity guide
 │   └── practice.py                                # 14 complexity practice problems with solutions
 ├── Arrays/
-│   ├── Searching_Algos/
-│   │   ├── 01_Linear_Search_Algo/
-│   │   │   ├── 00_linear_search.py                # Linear Search implementation
-│   │   │   ├── 01_find_all_occurrences.py         # Practice 1: Find all indices of target
-│   │   │   ├── 02_count_comparisons.py            # Practice 2: Count comparison operations
-│   │   │   ├── 03_find_max_element.py             # Practice 3: Find maximum element without max()
-│   │   │   └── README.md                          # Detailed Linear Search notes & dry runs
-│   │   └── 02_Binary_Search_Algo/
-│   │       └── 00_binary_search.py                # Binary Search on sorted array + complexity
-│   └── Sorting_Algos/
-│       ├── bubble_sort.py                         # Bubble Sort (with early-stopping optimization)
-│       ├── selection_sort.py                      # Selection Sort implementation
-│       └── insertion_sort.py                      # Insertion Sort (work in progress)
+│   ├── Python/
+│   │   ├── Searching_Algos/
+│   │   │   ├── 01_Linear_Search_Algo/
+│   │   │   │   ├── 00_linear_search.py            # Linear Search implementation
+│   │   │   │   ├── 01_find_all_occurrences.py     # Practice 1: Find all indices of target
+│   │   │   │   ├── 02_count_comparisons.py        # Practice 2: Count comparison operations
+│   │   │   │   ├── 03_find_max_element.py         # Practice 3: Find maximum element without max()
+│   │   │   │   └── README.md                      # Detailed Linear Search notes & dry runs
+│   │   │   └── 02_Binary_Search_Algo/
+│   │   │       └── 00_binary_search.py            # Binary Search on sorted array + complexity
+│   │   └── Sorting_Algos/
+│   │       ├── bubble_sort.py                     # Bubble Sort (with early-stopping optimization)
+│   │       ├── selection_sort.py                  # Selection Sort implementation
+│   │       ├── insertion_sort.py                  # Insertion Sort implementation
+│   │       ├── merge_sort.py                      # Merge Sort (divide & conquer)
+│   │       └── quick_sort.py                      # Quick Sort (in-place partitioning)
+│   └── JavaScript/
+│       └── Sorting_Algos/
+│           └── 01_selection_sort.js               # Selection Sort in JavaScript (ascending & descending)
 ├── Hashing/
 │   ├── character_frequency_queries.py             # Character frequency queries using array hashing
 │   └── query_frequency_of_elements.py             # Element frequency queries using dictionary hashing
@@ -194,7 +200,9 @@ DSA-With_Python/
     ├── Python/
     │   ├── 01_SONN.py                             # Sum of N natural numbers (parameterized & functional)
     │   ├── 02_factorial.py                        # Factorial of a number (parameterized & functional)
-    │   └── 03_rev_array.py                        # Reverse array/subarray using two-pointer recursion
+    │   ├── 03_rev_array.py                        # Reverse array/subarray using two-pointer recursion
+    │   ├── 04_palindrome.py                       # Check if a string is a palindrome recursively
+    │   └── 05_fibonacci.py                        # Find Nth Fibonacci number using recursion
     └── JavaScript/
         ├── 01_SONN.js                             # Sum of N natural numbers in JavaScript
         └── 02_factorial.js                        # Factorial of a number in JavaScript
@@ -203,13 +211,15 @@ DSA-With_Python/
 ### 📌 Current Highlights & Implemented Topics
 
 - **[Big-O Analysis](Big_O/)**: Thorough exploration of asymptotic analysis ($O(1)$, $O(\log n)$, $O(n)$, $O(n \log n)$, $O(n^2)$) with comprehensive theory notes ([note.md](Big_O/note.md)) and 14 solved practice problems ([practice.py](Big_O/practice.py)).
-- **[Arrays & Searching](Arrays/Searching_Algos/)**:
-  - **Linear Search**: Algorithm implementation and 3 practice problems covering multiple occurrences, counting comparison steps, and finding the maximum element ([Linear Search Guide](Arrays/Searching_Algos/01_Linear_Search_Algo/README.md)).
-  - **Binary Search**: Logarithmic search ($O(\log n)$) on sorted collections with time & space complexity analysis ([00_binary_search.py](Arrays/Searching_Algos/02_Binary_Search_Algo/00_binary_search.py)).
-- **[Sorting Algorithms](Arrays/Sorting_Algos/)**:
-  - **Bubble Sort**: Optimized with early termination (`is_swap` flag) for $O(n)$ best-case, supporting ascending and descending orders ([bubble_sort.py](Arrays/Sorting_Algos/bubble_sort.py)).
-  - **Selection Sort**: In-place minimum selection sort with $O(n^2)$ comparisons ([selection_sort.py](Arrays/Sorting_Algos/selection_sort.py)).
-  - **Insertion Sort**: Implementation in progress ([insertion_sort.py](Arrays/Sorting_Algos/insertion_sort.py)).
+- **[Arrays & Searching](Arrays/Python/Searching_Algos/)**:
+  - **Linear Search**: Algorithm implementation and 3 practice problems covering multiple occurrences, counting comparison steps, and finding the maximum element ([Linear Search Guide](Arrays/Python/Searching_Algos/01_Linear_Search_Algo/README.md)).
+  - **Binary Search**: Logarithmic search ($O(\log n)$) on sorted collections with time & space complexity analysis ([00_binary_search.py](Arrays/Python/Searching_Algos/02_Binary_Search_Algo/00_binary_search.py)).
+- **[Sorting Algorithms](Arrays/Python/Sorting_Algos/)**:
+  - **Bubble Sort**: Optimized with early termination (`is_swap` flag) for $O(n)$ best-case, supporting ascending and descending orders ([bubble_sort.py](Arrays/Python/Sorting_Algos/bubble_sort.py)).
+  - **Selection Sort**: In-place minimum/maximum selection sort with $O(n^2)$ comparisons in Python ([selection_sort.py](Arrays/Python/Sorting_Algos/selection_sort.py)) and JavaScript ([01_selection_sort.js](Arrays/JavaScript/Sorting_Algos/01_selection_sort.js)).
+  - **Insertion Sort**: In-place shifting insertion sort ([insertion_sort.py](Arrays/Python/Sorting_Algos/insertion_sort.py)).
+  - **Merge Sort**: Divide-and-conquer recursive sorting with $O(n \log n)$ time complexity ([merge_sort.py](Arrays/Python/Sorting_Algos/merge_sort.py)).
+  - **Quick Sort**: In-place Lomuto/Hoare-style pivot partitioning with recursive divide-and-conquer ([quick_sort.py](Arrays/Python/Sorting_Algos/quick_sort.py)).
 - **[Hashing](Hashing/)**:
   - Fixed-size array hashing for lowercase English character frequency queries with $O(1)$ lookup ([character_frequency_queries.py](Hashing/character_frequency_queries.py)).
   - Dictionary / hash map based frequency counting for integer query lookups ([query_frequency_of_elements.py](Hashing/query_frequency_of_elements.py)).
@@ -219,6 +229,8 @@ DSA-With_Python/
   - **Sum of N Natural Numbers**: Solved using both parameterized accumulation and functional return-value recursion in Python ([01_SONN.py](Recursion/Python/01_SONN.py)) and JavaScript ([01_SONN.js](Recursion/JavaScript/01_SONN.js)).
   - **Factorial of a Number**: Implemented using parameterized and functional recursive approaches in Python ([02_factorial.py](Recursion/Python/02_factorial.py)) and JavaScript ([02_factorial.js](Recursion/JavaScript/02_factorial.js)).
   - **Reverse an Array**: Two-pointer recursive swapping to reverse an array or subarray between indices `left` and `right` ([03_rev_array.py](Recursion/Python/03_rev_array.py)).
+  - **Palindrome Check**: Two-pointer recursive string palindrome checker ([04_palindrome.py](Recursion/Python/04_palindrome.py)).
+  - **Fibonacci Number**: Recursive calculation of the $N$-th Fibonacci number ([05_fibonacci.py](Recursion/Python/05_fibonacci.py)).
 
 ---
 
@@ -261,4 +273,4 @@ Become confident enough to solve unfamiliar algorithmic problems using structure
 
 **Language:** Python 🐍 *(with solutions also in JavaScript 🟨)*
 
-**Status:** 🚀 In Progress (29 Problems / Solutions)
+**Status:** 🚀 In Progress (34 Problems / Solutions)
